@@ -592,11 +592,16 @@
       <h2 class="sec-title">Selected Projects &amp; Deployed Products</h2>
       <p class="sec-desc">A selection of products and systems I have helped build and take into use. Each entry identifies the product focus and the work represented; links lead to live deployments or source repositories.</p>
     </div>
+    <div class="impact-strip reveal" aria-label="Professional impact" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:0 0 34px">
+      <div class="fact"><div class="fn">900+</div><div class="fl">UniXpress users</div></div>
+      <div class="fact"><div class="fn">200+</div><div class="fl">Students trained</div></div>
+      <div class="fact"><div class="fn">7</div><div class="fl">Professional focus areas</div></div>
+    </div>
     <div class="deploy-grid">
       <article class="deploy-card reveal">
         <div class="deploy-top"><span class="deploy-status">Live</span><span class="deploy-type">EdTech</span></div>
         <h3>UniXpress</h3>
-        <p>A Nigerian student platform for academic resources, project and SIWES support, campus services, contributors and learning workflows.</p><div class="deploy-stack"><strong>Contribution:</strong> Founder, product direction and software development</div>
+        <p>A Nigerian student platform for academic resources, project and SIWES support, campus services, contributors and learning workflows. The platform has grown to <strong>900+ users</strong>.</p><div class="deploy-stack"><strong>Contribution:</strong> Founder, product direction and software development</div>
         <div class="deploy-stack">PHP · JavaScript · MySQL · Web Platform</div>
         <div class="deploy-actions"><a class="deploy-link" href="https://unixpress.com.ng" target="_blank" rel="noopener">Open live product ↗</a></div>
       </article>
@@ -610,7 +615,7 @@
       <article class="deploy-card reveal">
         <div class="deploy-top"><span class="deploy-status">Live</span><span class="deploy-type">GIS / Climate</span></div>
         <h3>CARE-Map</h3>
-        <p>A GIS-oriented field and remote-sensing system supporting community intervention records, mapping and Sentinel-based vegetation analysis.</p><div class="deploy-stack"><strong>Contribution:</strong> GIS workflow design, geospatial analysis and system development</div>
+        <p>An implemented Nigeria-focused GIS and environmental intelligence platform with interactive PostGIS mapping, community reporting, field operations, spatial analysis and Sentinel-2 NDVI monitoring.</p><div class="deploy-stack"><strong>Contribution:</strong> GIS workflow design, geospatial analysis and system development</div>
         <div class="deploy-stack">GIS · Sentinel-2 · NDVI · Web Mapping</div>
         <div class="deploy-actions"><a class="deploy-link" href="https://care-map-alpha.vercel.app" target="_blank" rel="noopener">Open live product ↗</a><a class="deploy-link" href="https://github.com/Simmyt3r/CARE-Map" target="_blank" rel="noopener">Source ↗</a></div>
       </article>
@@ -624,7 +629,7 @@
       <article class="deploy-card reveal">
         <div class="deploy-top"><span class="deploy-status">Live</span><span class="deploy-type">Remote Sensing</span></div>
         <h3>RSCDS</h3>
-        <p>A satellite change-detection system for identifying newly established temporary settlements in remote areas and reviewing visual evidence.</p>
+        <p>A research prototype for satellite change-candidate screening, with a private analysis queue and human-review workflow. The project explicitly treats candidates as unverified and does not claim Sentinel-2 can identify individual tents or occupants.</p>
         <div class="deploy-stack">Satellite Imagery · Change Detection · GIS · Vercel</div>
         <div class="deploy-actions"><a class="deploy-link" href="https://rscds.vercel.app" target="_blank" rel="noopener">Open live product ↗</a><a class="deploy-link" href="https://github.com/Simmyt3r/RSCDS-Project" target="_blank" rel="noopener">Source ↗</a></div>
       </article>
@@ -634,6 +639,54 @@
         <p>A career-focused web product for presenting and reviewing professional profiles and CV-related information through a cleaner digital experience.</p>
         <div class="deploy-stack">HTML · CSS · JavaScript · Vercel</div>
         <div class="deploy-actions"><a class="deploy-link" href="https://careermirror-tau.vercel.app" target="_blank" rel="noopener">Open live product ↗</a></div>
+      </article>
+      <article class="deploy-card reveal">
+        <div class="deploy-top"><span class="deploy-status">Implemented</span><span class="deploy-type">Applied AI</span></div>
+        <h3>Silabs AI</h3>
+        <p>A modular AI engine with model inference, FastAPI endpoints, retrieval interfaces, dataset validation, fine-tuning workflows and behavioural evaluation.</p>
+        <div class="deploy-stack"><strong>Contribution:</strong> AI system architecture, engineering and model evaluation</div>
+        <div class="deploy-stack">Python · Transformers · FastAPI · RAG · LoRA</div>
+        <div class="deploy-actions"><a class="deploy-link" href="https://github.com/Simmyt3r/silabs-ai" target="_blank" rel="noopener">Source ↗</a></div>
+      </article>
+      <article class="deploy-card reveal">
+        <div class="deploy-top"><span class="deploy-status">Implemented</span><span class="deploy-type">NYSC Community</span></div>
+        <h3>MyPlatoon</h3>
+        <p>A nationwide NYSC community platform covering cohort-based communities, member discovery, announcements, skills, gigs and employer reputation workflows.</p>
+        <div class="deploy-stack"><strong>Contribution:</strong> Product engineering and platform workflow design</div>
+        <div class="deploy-stack">Web · Authentication · Community systems · Data workflows</div>
+        <div class="deploy-actions"><a class="deploy-link" href="https://github.com/Simmyt3r/MyPlatoon" target="_blank" rel="noopener">Source ↗</a></div>
+      </article>
+      <article class="deploy-card reveal">
+        <div class="deploy-top"><span class="deploy-status">Implemented</span><span class="deploy-type">Computer Vision</span></div>
+        <h3>CampPhoto AI</h3>
+        <p>An AI-assisted event-photo management system designed to organise large photo collections and match participant-consented reference photos to event images.</p>
+        <div class="deploy-stack"><strong>Contribution:</strong> Product concept and application development</div>
+        <div class="deploy-stack">Computer Vision · Face Matching · Image Processing</div>
+        <div class="deploy-actions"><a class="deploy-link" href="https://github.com/Simmyt3r/Camp-photo-ai" target="_blank" rel="noopener">Source ↗</a></div>
+      </article>
+      <article class="deploy-card reveal">
+        <div class="deploy-top"><span class="deploy-status">Prototype</span><span class="deploy-type">Cybersecurity</span></div>
+        <h3>Nigerian E-commerce Fraud Detector</h3>
+        <p>A browser-extension and Flask research prototype for assessing Nigerian e-commerce and social-vendor trust signals using heuristics, reporting and machine-learning components.</p>
+        <div class="deploy-stack"><strong>Contribution:</strong> Application design and detection workflow development</div>
+        <div class="deploy-stack">Python · Flask · JavaScript · Machine Learning</div>
+        <div class="deploy-actions"><a class="deploy-link" href="https://github.com/Simmyt3r/fraud_ecommerce_detectionbrowser-extension" target="_blank" rel="noopener">Source ↗</a></div>
+      </article>
+      <article class="deploy-card reveal">
+        <div class="deploy-top"><span class="deploy-status">Implemented</span><span class="deploy-type">Computer Vision</span></div>
+        <h3>Smart Attendance System</h3>
+        <p>A locally deployed attendance application using webcam-based facial recognition, LBPH and SQLite to record student attendance offline.</p>
+        <div class="deploy-stack"><strong>Contribution:</strong> System design and Python application development</div>
+        <div class="deploy-stack">Python · OpenCV · LBPH · SQLite</div>
+        <div class="deploy-actions"><a class="deploy-link" href="https://github.com/Simmyt3r/Smart-Attendance-Management-System-using-Haar-Cascade-and-LBPH" target="_blank" rel="noopener">Source ↗</a></div>
+      </article>
+      <article class="deploy-card reveal">
+        <div class="deploy-top"><span class="deploy-status">Implemented</span><span class="deploy-type">Identity &amp; OCR</span></div>
+        <h3>Student ID Verification</h3>
+        <p>A desktop verification workflow that extracts student-card text with OCR, checks records against a local database and applies a second-factor security question.</p>
+        <div class="deploy-stack"><strong>Contribution:</strong> Application engineering and verification workflow</div>
+        <div class="deploy-stack">Python · OCR · OpenCV · SQLite · Tkinter</div>
+        <div class="deploy-actions"><a class="deploy-link" href="https://github.com/Simmyt3r/ID-Card-Verification-System-Using-OCR-" target="_blank" rel="noopener">Source ↗</a></div>
       </article>
     </div>
   </div>
